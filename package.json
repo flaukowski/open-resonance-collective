@@ -1,0 +1,13 @@
+{
+  "name": "open-resonance-collective",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/tests/"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
